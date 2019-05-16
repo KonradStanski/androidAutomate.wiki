@@ -1,3 +1,5 @@
+Either the number or the keycode string can be used in the keycodeEvent() function
+
 - 0 :		KEYCODE_UNKNOWN" 
 - 1 :		KEYCODE_MENU" 
 - 2 :		KEYCODE_SOFT_RIGHT" 
