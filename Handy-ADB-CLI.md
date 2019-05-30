@@ -31,7 +31,8 @@
 - adb shell getevent -l
 - adb -s 0283548d344b7a24 shell sendevent
 
-
+### Kill All Apps
+adb shell ps | grep -v root | grep -v system | grep -v "android.process." | grep -v radio | grep -v "com.google.process." | grep -v "com.lge." | grep -v shell | grep -v NAME | awk '{print $NF}' | tr '\r' ' ' | xargs adb shell am force-stop
 
 
 - adb shell getevent -t /dev/input/event1 > recorded_touch_events
