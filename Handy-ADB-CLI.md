@@ -34,6 +34,9 @@
 ### Kill All Apps
 adb shell ps | grep -v root | grep -v system | grep -v "android.process." | grep -v radio | grep -v "com.google.process." | grep -v "com.lge." | grep -v shell | grep -v NAME | awk '{print $NF}' | tr '\r' ' ' | xargs adb shell am force-stop
 
+### Get cpu info
+adb shell getprop ro.product.cpu.abilist
+
 
 - adb shell getevent -t /dev/input/event1 > recorded_touch_events
 - adb push mysendevent /data/local/tmp/
