@@ -1,4 +1,5 @@
 Either the number or the keycode string can be used in the keycodeEvent() function
+https://developer.android.com/reference/android/view/KeyEvent
 
 - 0 :		KEYCODE_UNKNOWN" 
 - 1 :		KEYCODE_MENU" 
