@@ -1,6 +1,6 @@
 Welcome to the androidAutomate wiki!
 
 In the sidebar you will find:
-- [API Reference](https://github.com/KonradStanski/androidAutomate/wiki/API-Reference)
+- [API Reference](https://github.com/KonradStanski/androidAutomate/wiki/1.-API-Reference)
 - [KeyCodes](https://github.com/KonradStanski/androidAutomate/wiki/2.-KeyCodes)
 - Debugging FAQ
